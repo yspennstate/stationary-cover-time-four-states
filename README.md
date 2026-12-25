@@ -1,5 +1,7 @@
 # The stationary cover time of reversible chains on three and four states
 
+Zenodo: [doi:10.5281/zenodo.24125375](https://doi.org/10.5281/zenodo.24125375) (all versions).
+
 Paper, certificate and checking code for the cases n = 3 and n = 4 of Open Problem 6.30 in Aldous and Fill,
 *Reversible Markov Chains and Random Walks on Graphs*: every reversible chain on n states, started from its stationary
 law, has expected cover time at least (n-1)H_{n-1}, with equality only for the simple random walk on K_n. Chains
